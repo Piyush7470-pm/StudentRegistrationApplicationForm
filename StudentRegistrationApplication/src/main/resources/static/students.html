@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Records</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+    <div class="logo">Student Portal</div>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Registration</a>
+        <a href="students.html">Students</a>
+    </nav>
+</header>
+
+<main class="records-container">
+    <div class="records-heading">
+        <div>
+            <h2>Registered Students</h2>
+            <p class="muted">View, search, update or delete student records.</p>
+        </div>
+        <a href="register.html" class="btn">Add New Student</a>
+    </div>
+
+    <input type="search" id="searchInput" placeholder="Search by name, email or course...">
+    <p id="recordsMessage" class="message" role="status"></p>
+
+    <div class="table-wrapper">
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th><th>Name</th><th>Email</th><th>Mobile</th>
+                <th>Gender</th><th>Course</th><th>Address</th><th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="studentTable">
+            <tr><td colspan="8" class="empty">Loading student records...</td></tr>
+            </tbody>
+        </table>
+    </div>
+</main>
+
+<footer>© 2026 Student Registration Application | Mini Project</footer>
+<script src="js/script.js"></script>
+</body>
+</html>
